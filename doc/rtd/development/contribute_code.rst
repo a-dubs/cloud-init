@@ -8,6 +8,7 @@ Contribute to the code
    About the tests <testing.rst>
    Support a new cloud <datasource_creation.rst>
    Run integration tests <integration_tests.rst>
+   Oracle boot matrix <oracle_boot_matrix.rst>
    Extend cloud-config <module_creation.rst>
    Find bugs to fix <find_issues.rst>
 

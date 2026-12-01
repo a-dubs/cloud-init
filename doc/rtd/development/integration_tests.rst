@@ -13,6 +13,9 @@ Integration tests are written using ``pytest`` and are located at
 Setup is accomplished via a set of fixtures located in
 :file:`tests/integration_tests/conftest.py`.
 
+For opt-in OCI network-family and boot-transport validation, see
+:doc:`oracle_boot_matrix`.
+
 Test definition
 ===============
 
